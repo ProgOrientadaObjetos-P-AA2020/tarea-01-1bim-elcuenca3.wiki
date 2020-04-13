@@ -5,5 +5,5 @@
 4. Una ves descargado lo instalamos en nuestro computador escogiendo la ruta o tambien podiendo instalar como viene predeterminado en el programa
 5.Al final toda la instalación podemos ingresar a Dia.
 ### Funciones básicas del uso del software DIA-UML.
-Es un software que nos permite trabajar con diagramas que nos ayudan a comprender varios conceptos que nos ayuden a la realización de un programa donde trabajamos con: clases, atributos, funciones, variables, métodos. Que funcionan para crear diagramas UML.
+Es un software que nos permite trabajar con diagramas que nos ayudan a comprender varios conceptos acerca de la programación orientada a objetos y sus características dandonos un diagrama que nos permite realizar un programa.  
 
